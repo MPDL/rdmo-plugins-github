@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-09 16:03+0000\n"
+"POT-Creation-Date: 2026-12-16 12:47+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -184,11 +184,11 @@ msgstr "beispiel_ordner/beispiel_csv_datei.csv"
 msgid "example_folder/example_json_file.json"
 msgstr "beispiel_ordner/beispiel_json_datei.json"
 
-#: providers/exports.py:139
+#: providers/exports.py:158
 msgid "Something went wrong"
 msgstr "Etwas ist schief gelaufen"
 
-#: providers/exports.py:142
+#: providers/exports.py:161
 msgid ""
 "Either the export choices could not be created or the repository content "
 "would have been overwritten without a warning."
@@ -196,7 +196,7 @@ msgstr ""
 "Entweder konnten die Export-Optionen nicht erstellt werden oder der Inhalt "
 "des Repositoriums wäre ohne Warnung überschrieben worden."
 
-#: providers/exports.py:205
+#: providers/exports.py:224
 msgid ""
 "A file with the same path exists in the selected repository and will be "
 "overwritten"
@@ -204,7 +204,7 @@ msgstr ""
 "Eine Datei mit demselben Pfad existiert im ausgewählten Repositorium und "
 "wird überschrieben"
 
-#: providers/exports.py:311
+#: providers/exports.py:331
 msgid ""
 "not exported - it would have overwritten existing file in repository without "
 "a warning."
@@ -212,37 +212,37 @@ msgstr ""
 "nicht exportiert - es hätte die bestehende Datei im Repositorium ohne "
 "Warnung überschrieben."
 
-#: providers/exports.py:326
+#: providers/exports.py:347
 msgid "not exported - it could not be created."
 msgstr "nicht exportiert - es konnte nicht erstellt werden."
 
-#: providers/exports.py:329
+#: providers/exports.py:350
 msgid "successfully exported."
 msgstr "erfolgreich exportiert."
 
-#: providers/exports.py:388 providers/exports.py:392
+#: providers/exports.py:414 providers/exports.py:418
 msgid "not exported - something went wrong."
 msgstr "nicht exportiert - etwas ist schief gelaufen."
 
-#: providers/imports.py:86
+#: providers/imports.py:88
 msgid "GitHub Import"
 msgstr "GitHub-Import"
 
-#: providers/imports.py:100 providers/imports.py:146
+#: providers/imports.py:102 providers/imports.py:163
 msgid "Import error"
 msgstr "Fehler beim Import"
 
-#: providers/imports.py:100
+#: providers/imports.py:102
 msgid "Something went wrong."
 msgstr "Etwas ist schief gelaufen."
 
-#: providers/imports.py:147
+#: providers/imports.py:164
 msgid "Either none of the import choices exist or they could not be requested."
 msgstr ""
 "Entweder existieren die Importoptionen nicht oder sie konnten nicht "
 "angefragt werden."
 
-#: providers/imports.py:207
+#: providers/imports.py:224
 msgid ""
 "Either there is no file with this path in the selected repository or it "
 "cannot be requested"
@@ -250,19 +250,19 @@ msgstr ""
 "Entweder existiert keine Datei mit diesem Pfad im ausgewälten Repositorium "
 "oder sie kann nicht angefragt werden"
 
-#: providers/imports.py:210
+#: providers/imports.py:227
 msgid "Repository endpoint cannot be requested"
 msgstr "Der Repositorium-Endpunkt kann nicht angefragt werden"
 
-#: providers/imports.py:217
+#: providers/imports.py:234
 msgid "No languages found"
 msgstr "Keine Sprachen gefunden"
 
-#: providers/imports.py:222
+#: providers/imports.py:239
 msgid "No license found"
 msgstr "Keine Lizenz gefunden"
 
-#: providers/imports.py:321
+#: providers/imports.py:341
 msgid " and"
 msgstr " und"
 
@@ -293,9 +293,17 @@ msgstr ""
 "Das 'secret' für einen GitHub-Webhook zum Schließen einer Aufgabe (optional)."
 
 #: templates/plugins/github_export_form.html:10
-#: templates/plugins/github_export_form.html:12
+#: templates/plugins/github_export_form.html:14
 msgid "Export to GitHub"
 msgstr "Nach GitHub exportieren"
+
+#: templates/plugins/github_export_form.html:12
+msgid "For details about this plugin, please refer to the "
+msgstr "Weitere Informationen zu diesem Plugin finden Sie im "
+
+#: templates/plugins/github_export_form.html:12
+msgid "user manual"
+msgstr "Handbuch"
 
 #: templates/plugins/github_export_success.html:6
 msgid "Successful Export to GitHub"

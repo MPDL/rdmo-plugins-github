@@ -1,10 +1,26 @@
-{% extends 'projects/project_import_form.html' %}
-{% load i18n core_tags %}
+{% extends 'core/page.html' %}
+{% load i18n %}
+{% load core_tags %}
 
 {% block head %}
     {{ form.media }}
 {% endblock %}
 
 {% block page %}
-    {{ block.super }}
+
+    {% if not current_project %}
+    <h1>
+        {% blocktrans %}Create project from {{ source_title }}{% endblocktrans %}
+    </h1>
+
+    {% else %}
+    <h1>
+        {% blocktrans %}Import from {{ source_title }}{% endblocktrans %}
+    </h1>
+    {% endif %}
+
+    <p>{% trans 'For details about this plugin, please refer to the ' %}<a href="https://github.com/rdmorganiser/rdmo-plugins-maus/blob/main/user_manual.md" target="_blank" >{% trans 'user manual' %}</a>.</p>
+
+    {% bootstrap_form submit=_('Import values') %}
+
 {% endblock %}
