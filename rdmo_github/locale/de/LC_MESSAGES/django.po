@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-16 12:47+0000\n"
+"POT-Creation-Date: 2026-12-16 14:30+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -298,10 +298,12 @@ msgid "Export to GitHub"
 msgstr "Nach GitHub exportieren"
 
 #: templates/plugins/github_export_form.html:12
+#: templates/plugins/github_import_form.html:22
 msgid "For details about this plugin, please refer to the "
 msgstr "Weitere Informationen zu diesem Plugin finden Sie im "
 
 #: templates/plugins/github_export_form.html:12
+#: templates/plugins/github_import_form.html:22
 msgid "user manual"
 msgstr "Handbuch"
 
@@ -312,6 +314,20 @@ msgstr "Erfolgreicher Export nach GitHub"
 #: templates/plugins/github_export_success.html:14
 msgid "Go to GitHub repository"
 msgstr "Zum GitHub-Repositorium"
+
+#: templates/plugins/github_import_form.html:13
+#, python-format
+msgid "Create project from %(source_title)s"
+msgstr "Projekt aus %(source_title)s erstellen"
+
+#: templates/plugins/github_import_form.html:18
+#, python-format
+msgid "Import from %(source_title)s"
+msgstr "Aus %(source_title)s importieren"
+
+#: templates/plugins/github_import_form.html:24
+msgid "Import values"
+msgstr "Werte importieren"
 
 #: templates/plugins/github_import_success.html:12
 msgid "Successful Import from GitHub"
