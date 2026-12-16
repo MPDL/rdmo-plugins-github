@@ -2,6 +2,10 @@
 {% load i18n %}
 {% load core_tags %}
 
+{% block head %}
+    {{ form.media }}
+{% endblock %}
+
 {% block page %}
 
     {% if not current_project %}
